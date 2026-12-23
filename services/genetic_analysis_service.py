@@ -17,7 +17,7 @@ def analyze_genetic_report(report_text: str, report_id: str) -> GeneticReportRes
 
     result = client.chat.completions.create(
         # Hard-coded model
-        model="llama3-70b-8192",
+        model="openai/gpt-oss-120b",
         response_model=GeneticReportResponse,
         messages=messages
     )
